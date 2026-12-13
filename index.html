@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ELECTRO LAB</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="styles/main.css">
+</head><body class="menu">
+<canvas id="bg"></canvas>
+<header id="hud"><button class="px" id="home">МЕНЮ</button><span id="lvl"></span><div class="bar"><i id="xpbar"></i></div>
+<label>ЭФФЕКТЫ <input type="range" id="vol" min="0" max="100" value="40"></label><label>МУЗЫКА <input type="range" id="mvol" min="0" max="100" value="40"></label><button class="px" id="mus"></button><button class="px" id="mute"></button></header>
+<main id="app"></main>
+<div id="wipe"><canvas id="wcv"></canvas><b class="disc"></b><div class="cols"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i></div></div>
+<div id="toast"></div>
+<script src="scripts/physics.js"></script>
+<script src="scripts/audio.js"></script>
+<script src="scripts/store.js"></script>
+<script src="scripts/content.js"></script>
+<script src="scripts/lab.js"></script>
+<script src="scripts/practice.js"></script>
+<script src="scripts/main.js"></script>
+</body></html>
